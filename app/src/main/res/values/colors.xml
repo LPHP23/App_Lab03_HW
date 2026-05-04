@@ -1,0 +1,12 @@
+<resources>
+    <!-- Primary pastel yellow -->
+    <color name="yellow_pastel">#FFF3B0</color>
+    <color name="yellow_light">#FFF9DB</color>
+    <color name="yellow_soft">#FFE8A1</color>
+
+    <!-- Neutral -->
+    <color name="white">#FFFFFF</color>
+    <color name="gray_bg">#F6F7F9</color>
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#666666</color>
+</resources>
